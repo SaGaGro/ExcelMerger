@@ -426,6 +426,11 @@ const downloadMergedFile = async () => {
           </ol>
         </div>
       </div>
+      {/* Credit */}
+<div className="text-center mt-8 text-gray-500 text-sm">
+  © 2025 Kunatip U-tong
+</div>
+
     </div>
   );
 };
